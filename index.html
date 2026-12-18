@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08080b" />
+    <title>Live Cam</title>
+  </head>
+  <body>
+    <main class="camera-stage">
+      <div class="camera-frame">
+        <header class="camera-overlay">
+          <div class="title">live cam</div>
+          <div class="metrics" aria-label="Camera metrics">
+            <div class="metric"><span id="fps">--</span><small>FPS</small></div>
+            <div class="metric"><span id="resolution">--×--</span><small>RES</small></div>
+            <div class="metric"><span id="fingerCount">0</span><small>FINGERS</small></div>
+          </div>
+        </header>
+        <video id="camera" autoplay playsinline muted></video>
+        <canvas id="output" aria-label="Live camera preview"></canvas>
+        <div id="cameraPrompt" class="camera-prompt hidden">
+          <p id="message">Camera access is needed.</p>
+          <button id="startButton">Start camera</button>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
